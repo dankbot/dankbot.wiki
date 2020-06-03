@@ -44,4 +44,4 @@ In addition to these multipliers, levels give you multipliers as well as prestig
 1. `Playing dank memer` - `0.5?` - http://your-stupidity.needs-to-s.top/c3342d.gif
 2. `4:20` - `4.2%` - run commands at 4:20
 3. `4/20` - `4.2%` - run commands on 4/20
-4. `4/20 + 4:20` - `42%` - run commands on 4/20 at 4:20
+4. `4/20 + 4:20` - `42 or 420%` - run commands on 4/20 at 4:20
