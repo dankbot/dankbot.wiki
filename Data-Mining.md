@@ -64,7 +64,7 @@ In addition to these multipliers, levels give you multipliers as well as prestig
    - `50+ commands used` - `?` - use at least 50 different commands
    - `100+ commands used` - `?` - use at least 100 different commands
    - `200+ commands used` - `?` - use at least 200 different commands
-5. `Good boye` - `?` - afaik means you were never banned or blacklisted? or maybe don't spam? something like that
+5. `Good boye` - `?` - not warned
 6. `Pet named Pepe` - `0.25%` - own a pet named pepe
 7. `Pet Dragon` - `?` - own a pet dragon
 8. `PEPE TROPHY!` - `10%` - own a `Pepe Trophy`
