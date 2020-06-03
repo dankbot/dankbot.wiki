@@ -28,7 +28,8 @@ In addition to these multipliers, levels give you multipliers as well as prestig
 11. `6.9% multi for level 69` - `6.9%` - be on level 69 exactly
 12. `Won the Lottery` - `?` - win the lottery (there also used to be `Won thar Lottery`; was that a typo or is it different?)
 13. `Premium ` - `?` - subscribe on Patreon
-14. `EA gamer` - buy a lootbox
+14. `EA gamer` - `?` - buy a lootbox
+15. `NITRO BOOSTER` - `?` - boost the support server
 
 **Server specific**
 1. `Dank Memer channel` - `0.5%` - `dank-memer` in the channel name
