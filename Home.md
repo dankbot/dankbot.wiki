@@ -1,4 +1,4 @@
-DankBot is the dankest bot for grinding with the Dank Memer bot. It auto-types to your browser and fetches messages via a Discord Bot.
+DankBot is the dankest bot for farming/grinding with the Dank Memer bot. It auto-types into your browser and fetches any responses using a Discord Bot. The current version has a User Interface so you don't need to be into programming to use it, finally.
 
 ### Will I get banned
 
