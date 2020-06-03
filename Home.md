@@ -20,6 +20,8 @@ Channel IDs are the last part of the URL in the web discord - say the channel id
 
 The only way to get User IDs is to enable developer mode in Discord, right click on the nickname in a message sent by the specified user and select `Copy ID`.
 
+**The bot always tries to respond to events, this currently cannot be disabled.**
+
 **General Options**
 - `Bot Token` - your Discord Application's Bot token, the bot must be able to read messages in the `Type Channel ID` channel and send messages in `Notify Channel ID` channel
 - `Type Channel ID` - the bot will automatically load this channel in browser on startup and type there; changing the channel without updating it here is not supported and will lead to bugs
@@ -49,8 +51,24 @@ The only way to get User IDs is to enable developer mode in Discord, right click
 - `Auto-Dep Result` - after each deposit, a random value in this range will be left on your account
 - `Auto-Dep Account ID` - used only with mode set to `Give`, specifies the account ID of the user we should give to
 
+**Advanced Options**
+- `Chrome Path` - paste the path to `chrome.exe` here if you didn't install Chrome in the default location
+- `WebDriver Path` - don't change this probably
+
 ### Why gamble
 
 Gambling is obviously losing, but we only gamble 100 coins at a time with the sole purpose of gaining exp. Currently the bot can only `gamble` or `blackjack`, blackjack in particular gives quite a bit of exp so probably enable it.
 
 Don't gamble higher amounts. There's no option in the UI for that and for a good reason. A common strategy is doubling the amount of bet until you win, but the bot has a cap of 70k per game anyways, so you are going to lose faster than you think.
+
+### Commands
+
+The bot's prefix is `plz` and commands can only be used by the account specified by `Owner Account ID` in the GUI.
+
+- `stat` - shows the current money in wallet, as well as the grinded coins and items
+- `gamblestat` - shows the win/lost/drawn gambles and amount of coins from gamble
+- `bjstat` - shows the total amount of money won and lost, as well as the outcomes of blackjack games
+- `invfetch` - fetches the WHOLE inventory not just a single page, it takes a while so be patient
+- `transfer <who> <what>` - `gift`s more than a single item type; the format for `what` is a list of item descriptions with the format `<item name>: <item count>` separated by `;`. For example `plz transfer @dankbot fish: 5; note: 1`
+- `slowgive <who> <money>` - `give`s a given amount of money to the specified user, each time giving only 10k, as that's the tax-free amount
+- `autouse <what> <count>` - uses a specified item one item at a time, sending the specified amount of commands in total; this can only be used with cheese currently.
