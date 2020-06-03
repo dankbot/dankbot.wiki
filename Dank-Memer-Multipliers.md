@@ -24,7 +24,7 @@ In addition to these multipliers, levels give you multipliers as well as prestig
 10. daily streak of `pls daily` related
     - `7+ day streak` - `?` - use `pls daily` for at least 7 days
     - `20+ day streak` - `?` - use `pls daily` for at least 20 days
-    - `69+ day streak` - `?` - use `pls daily` for at least 20 days
+    - `69+ day streak` - `?` - use `pls daily` for at least 69 days
 11. `6.9% multi for level 69` - `6.9%` - be on level 69 exactly
 12. `Won the Lottery` - `?` - win the lottery (there also used to be `Won thar Lottery`; was that a typo or is it different?)
 13. `Premium ` - `?` - subscribe on Patreon
