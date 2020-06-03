@@ -6,6 +6,8 @@ No idea, maybe? I know several people who got banned, but for the use of alts. I
 
 Note that if you do this in a public place and not with just your friends, I mean sure your chances of getting banned are much much higher. Don't do that probably.
 
+From the legacy code it seems that you can get auto-banned if you spam at least 10k cooldowns or messages starting with the prefix sent in less that 0.5 from the previous one. Don't do that. There's code in the bot preventing such spam from happening. Because of that don't run two instances of the bot on a single account.
+
 ### How
 
 0. Download Chrome if you don't have it already
