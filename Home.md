@@ -14,6 +14,8 @@ Note that if you do this in a public place and not with just your friends, I mea
 3. Create a new profile, enter the token in the UI, as well as all required IDs and run the bot
 4. Log in to your Discord account with the newly opened Chrome window
 
+Also, probably always have a few Life Savers in the inventory in case `pls search` kills you.
+
 ### Configuration
 
 Channel IDs are the last part of the URL in the web discord - say the channel id for the URL `https://discord.com/channels/470337009886429194/491466924799164426` is 491466924799164426. Another way to get them is to enable developer mode in Discord, and right click on the channel and select `Copy ID`.
