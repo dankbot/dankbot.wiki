@@ -35,7 +35,7 @@ In addition to these multipliers, levels give you multipliers as well as prestig
 1. `Dank Memer channel` - `0.5%` - `dank-memer` in the channel name
 2. `Froggy Fresh` - `0.5%` - `🐸` in the channel name (can be combined with 2)
 3. `Subbed to Updates` - `?` - server subbed to updates via `pls subscribe`
-4. `Premium Server` - `?` - premium server
+4. `Premium Server` - `1%` - premium server
 5. `69 server emojis` - `?` - exactly 69 emojis on the server (normal + animated)
 6. `69+ server emojis` - `?` - at least 59 emojis on the server (normal + animated)
 7. `Dank Memer Official` - `?` - be on the support server
