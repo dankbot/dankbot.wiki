@@ -10,7 +10,7 @@ In addition to these multipliers, levels give you multipliers as well as prestig
    - `Gift giver` - `?` - `?`
    - `Gift god` - `?` - `?`
    - `You dun gifted` - `?` - `?`
-   - `LITERALLY SANTA IRL` - `?` - `gift` at least 5,000 items (needs to be verified)
+   - `LITERALLY SANTA IRL` - `?` - `gift` at least 5,000 items
 4. `Tips Enabled` - `1%` - have tips enabled
 5. total *different* command use count related
    - `50+ commands used` - `?` - use at least 50 different commands
@@ -18,7 +18,7 @@ In addition to these multipliers, levels give you multipliers as well as prestig
    - `200+ commands used` - `?` - use at least 200 different commands
 5. `Good boye` - `?` - not warned
 6. `Pet named Pepe` - `0.25%` - own a pet named pepe
-7. `Pet Dragon` - `?` - own a pet dragon
+7. `Pet Dragon` - `0.25%` - own a pet dragon
 8. `PEPE TROPHY!` - `10%` - own a `Pepe Trophy`
 9. `Upvoted` - `?` - vote at least once, see `pls vote`
 10. daily streak of `pls daily` related
@@ -26,7 +26,7 @@ In addition to these multipliers, levels give you multipliers as well as prestig
     - `20+ day streak` - `?` - use `pls daily` for at least 20 days
     - `69+ day streak` - `?` - use `pls daily` for at least 69 days
 11. `6.9% multi for level 69` - `6.9%` - be on level 69 exactly
-12. `Won the Lottery` - `?` - win the lottery (there also is `Won thar Lottery`; it's the same thing except pirate speech is enabled)
+12. `Won the Lottery` - `?` - win the lottery (there also is `Won thar Lottery`; it's the same thing just with pirate speak enabled)
 13. `Premium ` - `?` - subscribe on Patreon
 14. `EA gamer` - `?` - buy a lootbox
 15. `NITRO BOOSTER` - `?` - boost the support server
